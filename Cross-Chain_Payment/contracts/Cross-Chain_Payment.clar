@@ -65,7 +65,6 @@
     verified-at: uint
   }
 )
-
 ;; User payment history
 (define-map user-payments
   { user: principal, index: uint }
