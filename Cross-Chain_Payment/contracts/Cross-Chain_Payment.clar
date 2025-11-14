@@ -38,7 +38,6 @@
     total-verifications: uint
   }
 )
-
 ;; Payment records
 (define-map payments
   uint ;; payment-id
