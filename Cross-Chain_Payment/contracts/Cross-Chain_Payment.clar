@@ -198,7 +198,6 @@
 )
 
 ;; Public Functions - Oracle Verification
-
 (define-public (verify-payment
   (payment-id uint)
   (tx-hash (string-ascii 128))
