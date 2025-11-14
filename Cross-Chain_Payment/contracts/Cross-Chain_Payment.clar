@@ -308,7 +308,6 @@
     (ok true)
   )
 )
-
 (define-public (emergency-refund (payment-id uint))
   (let (
     (payment (unwrap! (map-get? payments payment-id) err-not-found))
